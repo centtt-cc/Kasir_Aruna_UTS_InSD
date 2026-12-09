@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "kode_transaksi": "TRX-ARN-20261209-001",
+    "waktu": "2026-12-09 09:15:22",
+    "nama_pelanggan": "Ibu Sari Wulandari",
+    "metode_pembayaran": "QRIS",
+    "status": "BERHASIL",
+    "alasan_gagal": null,
+    "detail_alasan": [],
+    "total_item": 3,
+    "total_harga": 233000,
+    "items": [
+      {
+        "beras_id": 1,
+        "nama_beras": "Beras Pandan Wangi Cianjur",
+        "kemasan": "5 kg",
+        "harga_satuan": 82000,
+        "jumlah": 2,
+        "subtotal": 164000
+      },
+      {
+        "beras_id": 3,
+        "nama_beras": "Beras Setra Ramos (IR 64) Kepala",
+        "kemasan": "5 kg",
+        "harga_satuan": 69000,
+        "jumlah": 1,
+        "subtotal": 69000
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "kode_transaksi": "TRX-ARN-20261209-002",
+    "waktu": "2026-12-09 10:42:08",
+    "nama_pelanggan": "Warung Makan Berkah",
+    "metode_pembayaran": "Transfer Bank",
+    "status": "GAGAL",
+    "alasan_gagal": "Stok 'Beras Mentik Wangi Susu (5 kg)' sedang HABIS (tersedia 0 kemasan).",
+    "detail_alasan": [
+      "Stok 'Beras Mentik Wangi Susu (5 kg)' sedang HABIS (tersedia 0 kemasan)."
+    ],
+    "total_item": 4,
+    "total_harga": 344000,
+    "items": [
+      {
+        "beras_id": 4,
+        "nama_beras": "Beras Mentik Wangi Susu",
+        "kemasan": "5 kg",
+        "harga_satuan": 86000,
+        "jumlah": 4,
+        "subtotal": 344000
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "kode_transaksi": "TRX-ARN-20261209-003",
+    "waktu": "2026-12-09 13:20:45",
+    "nama_pelanggan": "Bapak Hendra Wijaya",
+    "metode_pembayaran": "Tunai",
+    "status": "BERHASIL",
+    "alasan_gagal": null,
+    "detail_alasan": [],
+    "total_item": 2,
+    "total_harga": 122000,
+    "items": [
+      {
+        "beras_id": 5,
+        "nama_beras": "Beras Merah Organik Aruna",
+        "kemasan": "2 kg",
+        "harga_satuan": 48000,
+        "jumlah": 1,
+        "subtotal": 48000
+      },
+      {
+        "beras_id": 8,
+        "nama_beras": "Beras Basmati India Long Grain",
+        "kemasan": "2 kg",
+        "harga_satuan": 74000,
+        "jumlah": 1,
+        "subtotal": 74000
+      }
+    ]
+  }
+]

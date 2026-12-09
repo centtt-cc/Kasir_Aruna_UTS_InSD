@@ -1,0 +1,128 @@
+[
+  {
+    "id": 1,
+    "nama": "Beras Pandan Wangi Cianjur",
+    "kategori": "Premium",
+    "kemasan": "5 kg",
+    "harga": 82000,
+    "jumlah_stok": 24,
+    "deskripsi": "Aroma pandan alami, tekstur pulen lembut, cocok untuk nasi rumahan dan restoran."
+  },
+  {
+    "id": 2,
+    "nama": "Beras Rojolele Delanggu Super",
+    "kategori": "Premium",
+    "kemasan": "5 kg",
+    "harga": 78000,
+    "jumlah_stok": 6,
+    "deskripsi": "Beras pulen putih bersih khas Klaten dengan rasa gurih alami."
+  },
+  {
+    "id": 3,
+    "nama": "Beras Setra Ramos (IR 64) Kepala",
+    "kategori": "Medium",
+    "kemasan": "5 kg",
+    "harga": 69000,
+    "jumlah_stok": 35,
+    "deskripsi": "Beras harian favorit keluarga, pulen sedang dan tidak mudah basi."
+  },
+  {
+    "id": 4,
+    "nama": "Beras Mentik Wangi Susu",
+    "kategori": "Premium",
+    "kemasan": "5 kg",
+    "harga": 86000,
+    "jumlah_stok": 0,
+    "deskripsi": "Butiran putih susu, sangat pulen dan wangi. (Stok habis untuk uji skenario gagal)"
+  },
+  {
+    "id": 5,
+    "nama": "Beras Merah Organik Aruna",
+    "kategori": "Organik",
+    "kemasan": "2 kg",
+    "harga": 48000,
+    "jumlah_stok": 14,
+    "deskripsi": "Tinggi serat, indeks glikemik rendah, bebas pestisida kimia."
+  },
+  {
+    "id": 6,
+    "nama": "Beras Hitam Organik Pilihan",
+    "kategori": "Organik",
+    "kemasan": "2 kg",
+    "harga": 56000,
+    "jumlah_stok": 4,
+    "deskripsi": "Kaya antioksidan antosianin dengan aroma khas yang nikmat."
+  },
+  {
+    "id": 7,
+    "nama": "Beras Coklat (Brown Rice) Sehat",
+    "kategori": "Organik",
+    "kemasan": "2 kg",
+    "harga": 46000,
+    "jumlah_stok": 12,
+    "deskripsi": "Diproses minimal untuk menjaga kulit ari dan nutrisi alami beras."
+  },
+  {
+    "id": 8,
+    "nama": "Beras Basmati India Long Grain",
+    "kategori": "Khusus & Impor",
+    "kemasan": "2 kg",
+    "harga": 74000,
+    "jumlah_stok": 8,
+    "deskripsi": "Butiran panjang dan pera, ideal untuk nasi briyani, kebuli, dan mandhi."
+  },
+  {
+    "id": 9,
+    "nama": "Beras Japonica Sushi Grade",
+    "kategori": "Khusus & Impor",
+    "kemasan": "2 kg",
+    "harga": 68000,
+    "jumlah_stok": 0,
+    "deskripsi": "Butiran pendek dan lengket pas, khusus untuk sushi, onigiri, dan donburi."
+  },
+  {
+    "id": 10,
+    "nama": "Beras Solok Sokan Pera",
+    "kategori": "Medium",
+    "kemasan": "5 kg",
+    "harga": 75000,
+    "jumlah_stok": 19,
+    "deskripsi": "Tekstur pera khas Sumatera Barat, cocok untuk nasi goreng dan masakan Padang."
+  },
+  {
+    "id": 11,
+    "nama": "Beras Ketan Putih Super",
+    "kategori": "Ketan",
+    "kemasan": "2 kg",
+    "harga": 42000,
+    "jumlah_stok": 15,
+    "deskripsi": "Putih bersih dan legit, cocok untuk lemper, bubur ketan, dan jajanan pasar."
+  },
+  {
+    "id": 12,
+    "nama": "Beras Ketan Hitam Legit",
+    "kategori": "Ketan",
+    "kemasan": "1 kg",
+    "harga": 28000,
+    "jumlah_stok": 5,
+    "deskripsi": "Ketan hitam pilihan untuk bubur ketan hitam dan tape ketan."
+  },
+  {
+    "id": 13,
+    "nama": "Beras Setra Ramos Karung Besar",
+    "kategori": "Grosir",
+    "kemasan": "25 kg",
+    "harga": 335000,
+    "jumlah_stok": 11,
+    "deskripsi": "Kemasan ekonomis 25 kg untuk katering, warung makan, dan stok keluarga besar."
+  },
+  {
+    "id": 14,
+    "nama": "Beras Pandan Wangi Karung Besar",
+    "kategori": "Grosir",
+    "kemasan": "25 kg",
+    "harga": 395000,
+    "jumlah_stok": 3,
+    "deskripsi": "Kemasan karung 25 kg kualitas premium untuk usaha kuliner."
+  }
+]
