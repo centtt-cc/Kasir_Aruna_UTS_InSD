@@ -4,7 +4,7 @@ import { ref, computed, onMounted, onUnmounted } from 'vue'
 // ---------------------------------------------------------
 // Konfigurasi API & Ambang Batas Stok
 // ---------------------------------------------------------
-const API_BASE = 'http://127.0.0.1:8000','https://kasir-aruna-uts-in-sd-lwp1.vercel.app/'
+const API_BASE = 'https://kasir-aruna-uts-in-sd-lwp1.vercel.app/',
 const API_BERAS = `${API_BASE}/api/beras`
 const API_TRANSAKSI = `${API_BASE}/api/transaksi`
 const THRESHOLD_MENIPIS = 10 // 0 = Habis, 1-10 = Menipis, >10 = Aman
