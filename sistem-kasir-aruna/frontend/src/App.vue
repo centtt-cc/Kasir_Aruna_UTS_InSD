@@ -15,6 +15,10 @@ const API_TRANSAKSI = `${API_BASE}/api/transaksi`
 
 const THRESHOLD_MENIPIS = 10 // 0 = Habis, 1-10 = Menipis, >10 = Aman
 
+console.log("Backend URL:", API_BASE)
+console.log("Endpoint Beras:", API_BERAS)
+console.log("Endpoint Transaksi:", API_TRANSAKSI)
+
 // ---------------------------------------------------------
 // Navigasi Halaman (Tersinkronisasi dengan URL Hash)
 // Halaman: 'kasir' | 'transaksi-berhasil' | 'transaksi-gagal' | 'stok' | 'history'
