@@ -5,6 +5,7 @@ import { ref, computed, onMounted, onUnmounted } from 'vue'
 // Konfigurasi API & Ambang Batas Stok
 // ---------------------------------------------------------
 const API_BASE = 'http://127.0.0.1:8000',
+const API_URL = import.meta.env.VITE_API_URL;
 const API_BERAS = `${API_BASE}/api/beras`
 const API_TRANSAKSI = `${API_BASE}/api/transaksi`
 const THRESHOLD_MENIPIS = 10 // 0 = Habis, 1-10 = Menipis, >10 = Aman
@@ -14,6 +15,19 @@ const THRESHOLD_MENIPIS = 10 // 0 = Habis, 1-10 = Menipis, >10 = Aman
 // Halaman: 'kasir' | 'transaksi-berhasil' | 'transaksi-gagal' | 'stok' | 'history'
 // ---------------------------------------------------------
 const activePage = ref('kasir')
+
+export async function apiRequest(endpoint,
+option = {}) {
+  const response = await fetch (
+    `${API_URL}${endpoint}`,
+    {
+      ...options,
+      headers:{
+        "Content-Type":"application/json",
+        ...options.headers,
+      },
+    }
+    };
 
 function navigateTo(page) {
   activePage.value = page
