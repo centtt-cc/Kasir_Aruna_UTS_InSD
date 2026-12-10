@@ -183,7 +183,10 @@ app.add_middleware(
         "http://127.0.0.1:4173"
         "https://kasir-aruna-uts-in-6vqutwul0-cent11.vercel.app/",
         "*",
-    ],
+    ]
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
