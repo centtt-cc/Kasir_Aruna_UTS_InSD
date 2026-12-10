@@ -27,7 +27,14 @@ option = {}) {
         ...options.headers,
       },
     }
-    };
+  });
+
+  if (!response.ok){
+    throw new Error(`API Error: ${response.status}`);
+  }
+
+  return response.json():
+}
 
 function navigateTo(page) {
   activePage.value = page
