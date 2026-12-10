@@ -125,23 +125,27 @@ function showToast(type, message) {
 async function fetchBeras() {
   isLoadingBeras.value = true
   errorMessage.value = ''
+
   try {
     const response = await fetch(API_BERAS)
+
     if (!response.ok) {
-      throw new Error(`Server merespons dengan status ${response.status}`)
+      throw new Error(`HTTP ${response.status}: ${await response.text()}`)
     }
+
     const data = await response.json()
     berasList.value = data
     syncCartStockInfo()
+
   } catch (err) {
-    errorMessage.value =
-      'Gagal terhubung ke backend FastAPI. Pastikan server berjalan di http://127.0.0.1:8000.'
+    errorMessage.value = `Gagal mengambil data beras: ${err.message}`
+    console.error('URL:', API_BERAS)
     console.error('Error fetchBeras:', err)
+
   } finally {
     isLoadingBeras.value = false
   }
 }
-
 async function fetchHistory() {
   isLoadingHistory.value = true
   try {
