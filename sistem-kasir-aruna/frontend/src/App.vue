@@ -6,7 +6,7 @@ import { ref, computed, onMounted, onUnmounted } from 'vue'
 // ---------------------------------------------------------
 const API_BASE = (
   import.meta.env.VITE_API_URL||
-"http://127.0.0.1:8000"
+"https://kasir-aruna-uts-in-6vqutwul0-cent11.vercel.app"
 ).replace(/\/+$/,"");
 const API_URL = API_BASE;
 const API_BERAS = `${API_URL}/api/beras`
