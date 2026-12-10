@@ -3,6 +3,7 @@ from datetime import datetime
 import json
 from pathlib import Path
 from typing import List, Literal, Optional
+from fastapi.middleware.cors import CORSMiddleware
 
 from fastapi import FastAPI, HTTPException, Query, status
 from fastapi.middleware.cors import CORSMiddleware
