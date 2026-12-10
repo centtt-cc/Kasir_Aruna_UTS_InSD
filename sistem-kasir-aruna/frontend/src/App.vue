@@ -24,10 +24,10 @@ option = {}) {
   const response = await fetch (
     `${API_URL}${endpoint}`,
     {
-      ...options,
+      ...option,
       headers:{
         "Content-Type":"application/json",
-        ...options.headers,
+        ...option.headers,
       },
     }
   });
@@ -36,7 +36,7 @@ option = {}) {
     throw new Error(`API Error: ${response.status}`);
   }
 
-  return response.json():
+  return response.json();
 }
 
 function navigateTo(page) {
