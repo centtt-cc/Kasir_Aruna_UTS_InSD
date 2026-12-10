@@ -20,14 +20,14 @@ const THRESHOLD_MENIPIS = 10 // 0 = Habis, 1-10 = Menipis, >10 = Aman
 const activePage = ref('kasir')
 
 export async function apiRequest(endpoint,
-option = {}) {
+options = {}) {
   const response = await fetch (
     `${API_URL}${endpoint}`,
     {
-      ...option,
+      ...options,
       headers:{
         "Content-Type":"application/json",
-        ...option.headers,
+        ...options.headers,
       },
     }
   });
