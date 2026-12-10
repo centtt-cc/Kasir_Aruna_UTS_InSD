@@ -4,8 +4,11 @@ import { ref, computed, onMounted, onUnmounted } from 'vue'
 // ---------------------------------------------------------
 // Konfigurasi API & Ambang Batas Stok
 // ---------------------------------------------------------
-const API_BASE = import.meta.env.VITE_API_URL;
-const API_URL = API_BASE.replace(/\/+$/,"");
+const API_BASE = (
+  import.meta.env.VITE_API_URL||
+"http://127.0.0.1:8000"
+).replace(/\/+$/,"");
+const API_URL = API_BASE;
 const API_BERAS = `${API_BASE}/api/beras`
 const API_TRANSAKSI = `${API_BASE}/api/transaksi`
 const THRESHOLD_MENIPIS = 10 // 0 = Habis, 1-10 = Menipis, >10 = Aman
