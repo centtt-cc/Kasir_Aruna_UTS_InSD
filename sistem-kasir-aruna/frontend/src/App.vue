@@ -19,25 +19,6 @@ const THRESHOLD_MENIPIS = 10 // 0 = Habis, 1-10 = Menipis, >10 = Aman
 // ---------------------------------------------------------
 const activePage = ref('kasir')
 
-export async function apiRequest(endpoint,
-options = {}) {
-  const response = await fetch (
-    `${API_URL}${endpoint}`,
-    {
-      ...options,
-      headers:{
-        "Content-Type":"application/json",
-        ...options.headers,
-      },
-    }
-  });
-
-  if (!response.ok){
-    throw new Error(`API Error: ${response.status}`);
-  }
-
-  return response.json();
-}
 
 function navigateTo(page) {
   activePage.value = page
