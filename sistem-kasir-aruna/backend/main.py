@@ -182,6 +182,7 @@ app.add_middleware(
         "http://localhost:5173",
         "http://127.0.0.1:5173",
         "https://kasir-aruna-uts-in-6vqutwul0-cent11.vercel.app",
+        "https://kasir-aruna-uts-in-sd.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
